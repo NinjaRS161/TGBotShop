@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+.env
+.venv/
+venv/
+
+*.db
+*.sqlite
+*.sqlite3
+
+*.log
+orders_log
+orders_log.txt
+price_changes.log
